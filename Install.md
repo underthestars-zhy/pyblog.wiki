@@ -12,6 +12,11 @@
 3. `python3 clean.py`
 4. `python3 main.py`
 
+## Install themes
+
+1. Download the theme_main.py file and place it in the website and directory.
+2. Modify the theme in main.py, pay attention to the case of the name.
+
 ## QA
 
 Q: Do I need a database?
