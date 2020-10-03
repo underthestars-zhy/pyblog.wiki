@@ -10,6 +10,8 @@ def theme_main ():
     os.system("wget https://github.com/") #Fill in your com_main.py file address
     os.system("clear")
     return True
+def theme_tf ():
+    return "OMG" #Fill in your topic name in "", case sensitive.
 ```
 
 ### Make a main_txt.py
