@@ -2,8 +2,9 @@
 
 1. Download the master file
 2. Open ssh connection
-3. `cd /www/wwwroot/_website_`
-4. `python3 main.py`
+3. `yum install -y unzip zip`
+4. `cd /www/wwwroot/_website_`
+5. `python3 main.py`
 
 ## Re-install
 
