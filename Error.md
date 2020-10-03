@@ -9,3 +9,9 @@ You may have entered the wrong account or password information.
 
 ### Error#2
 There is an error in your theme main configuration file, please check.
+
+### Error#3
+The subject name does not match.
+
+### Error#4
+The theme is not installed or the theme name is modified.
