@@ -1,1 +1,1 @@
-PyBlog Made By UTS
+The **PyBlog** control system is proudly produced by **UTS** !
