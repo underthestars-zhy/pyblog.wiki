@@ -21,3 +21,6 @@ Communication error with the main command operation file of the subject or commu
 
 ### Error#6
 You have not downloaded the main index file, please execute the download command.
+
+### Error#7
+Failed to create Index file, or communication failed.
