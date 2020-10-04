@@ -6,8 +6,7 @@
 4. `python3 main.py`
 
 **Recommended implementation**:
-<br>
-`yum update`
+1. `yum update`
 
 ## Re-install
 
