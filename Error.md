@@ -24,3 +24,6 @@ You have not downloaded the main index file, please execute the download command
 
 ### Error#7
 Failed to create Index file, or communication failed.
+
+### Error#8
+Failed to communicate with the database or save data after getting the returned result when creating the main file.
