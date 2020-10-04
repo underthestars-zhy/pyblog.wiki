@@ -18,3 +18,6 @@ The theme is not installed or the theme name is modified.
 
 ### Error#5
 Communication error with the main command operation file of the subject or communication error between the command operation file and the command modification file.
+
+### Error#6
+You have not downloaded the main index file, please execute the download command.
