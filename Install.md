@@ -5,6 +5,9 @@
 3. `cd /www/wwwroot/_website_`
 4. `python3 main.py`
 
+**Recommended implementation**:
+`yum update`
+
 ## Re-install
 
 1. Open ssh connection
