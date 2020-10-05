@@ -3,7 +3,8 @@
 1. Download the master file
 2. Open ssh connection
 3. `cd /www/wwwroot/_website_`
-4. `python3 main.py`
+4. Install Python>=3.8.5
+4. `python(3) main.py`
 
 **Recommended implementation**:
 1. `yum update`
