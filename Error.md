@@ -27,3 +27,6 @@ Failed to create Index file, or communication failed.
 
 ### Error#8
 Failed to communicate with the database or save data after getting the returned result when creating the main file.
+
+### Error#9
+Unable to find the plug-in needed by the system, it was added in Beta5.
