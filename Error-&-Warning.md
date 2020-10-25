@@ -1,4 +1,4 @@
-## Why is there a problem
+## Why is there a problem-Error
 When you run or input the wrong characters, it will report an error, but we have some built-in error messages.
 
 ### Error#0
@@ -30,3 +30,9 @@ Failed to communicate with the database or save data after getting the returned 
 
 ### Error#9
 Unable to find the plug-in needed by the system, it was added in Beta5.
+
+## Why is there a problem-Warning
+When you are performing certain operations, the program may have minor problems in reading, writing, etc. These problems can be solved without exiting the program.
+
+### Warning#0
+A function transfer error occurred when writing About Page.
