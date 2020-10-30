@@ -36,3 +36,6 @@ When you are performing certain operations, the program may have minor problems 
 
 ### Warning#0
 A function transfer error occurred when writing About Page.
+
+### Warning#1
+An error occurred while reading the file.
